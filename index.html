@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Dashboard</h1>
+    <button id="theme-toggle" aria-label="Toggle theme">🌙 Toggle Theme</button>
+  </header>
+
+  <main>
+    <section id="greeting" aria-label="Greeting widget">
+      <!-- Greeting, time, date rendered by JS -->
+      <div class="name-input-group">
+        <label for="name-input">Your name:</label>
+        <input type="text" id="name-input" placeholder="Enter your name" maxlength="50" />
+        <button id="name-save">Save</button>
+      </div>
+    </section>
+
+    <section id="timer" aria-label="Focus timer widget">
+      <!-- Timer rendered by JS -->
+    </section>
+
+    <section id="todo" aria-label="To-do list widget">
+      <!-- Tasks rendered by JS -->
+    </section>
+
+    <section id="links" aria-label="Quick links widget">
+      <!-- Links rendered by JS -->
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
